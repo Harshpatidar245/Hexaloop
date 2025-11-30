@@ -48,7 +48,7 @@ export function Footer() {
                   key={index}
                   href={social.href}
                   aria-label={social.label}
-                  className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors"
+                  className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center transition transform duration-200 ease-out hover:scale-110 hover:bg-blue-600/95 focus:outline-none focus:ring-2 focus:ring-blue-400"
                 >
                   <social.icon className="w-5 h-5" />
                 </a>
@@ -66,7 +66,7 @@ export function Footer() {
                       const id = link.toLowerCase().replace(' ', '-');
                       document.getElementById(id === 'home' ? 'home' : id)?.scrollIntoView({ behavior: 'smooth' });
                     }}
-                    className="text-gray-300 hover:text-blue-400 transition-colors"
+                    className="text-gray-300 hover:text-blue-400 transition transform duration-150 ease-out hover:translate-x-1"
                   >
                     {link}
                   </button>
@@ -111,11 +111,11 @@ export function Footer() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="bg-gray-800 border-gray-700 text-white placeholder:text-gray-400 focus:border-blue-400"
+                className="bg-gray-800 border-gray-700 text-white placeholder:text-gray-400 focus:border-blue-400 transition"
               />
               <Button
                 type="submit"
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-lg"
+                className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition transform duration-150 active:scale-95"
               >
                 Subscribe
               </Button>

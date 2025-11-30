@@ -45,7 +45,7 @@ export function AboutSection() {
             {beliefs.map((belief, index) => (
               <Card
                 key={index}
-                className="border-2 hover:border-blue-600 transition-all duration-300 hover:shadow-xl group"
+                className="border border-gray-200 transition-all duration-300 hover:shadow-xl group"
               >
                 <CardContent className="p-6 md:p-8 text-center">
                   <div className="mb-4 flex justify-center">

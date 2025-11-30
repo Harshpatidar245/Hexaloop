@@ -35,16 +35,20 @@ export function Navigation() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white shadow-md' : 'bg-white/95'
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 backdrop-blur-md ${
+        isScrolled
+          ? 'bg-white/70 dark:bg-black/60 shadow-md'
+          : 'bg-white/60 dark:bg-black/50'
       }`}
+      aria-label="Main navigation"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 md:h-20">
           <div className="flex items-center">
             <button
               onClick={() => scrollToSection('home')}
-              className="text-2xl md:text-3xl font-bold text-blue-600 hover:text-blue-700 transition-colors"
+              className="text-2xl md:text-3xl font-bold text-blue-600 hover:text-blue-700 transition transform duration-150 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-400 rounded"
+              aria-label="Go to top / Home"
             >
               Hexaloop
             </button>

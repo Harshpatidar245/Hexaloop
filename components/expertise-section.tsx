@@ -58,7 +58,7 @@ export function ExpertiseSection() {
             return (
               <div
                 key={index}
-                className="group bg-white p-6 md:p-8 rounded-xl border-2 border-gray-200 hover:border-blue-600 hover:shadow-xl transition-all duration-300 flex flex-col items-center justify-center text-center cursor-pointer hover:-translate-y-2"
+                className="group bg-white p-6 md:p-8 rounded-xl border border-gray-200 hover:shadow-xl transition-all duration-300 flex flex-col items-center justify-center text-center cursor-pointer hover:-translate-y-2"
               >
                 <Icon className="w-10 h-10 md:w-12 md:h-12 text-blue-600 mb-3 md:mb-4 group-hover:scale-110 transition-transform" />
                 <h3 className="text-base md:text-lg font-bold text-gray-900 mb-1">

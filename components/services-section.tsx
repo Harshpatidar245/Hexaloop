@@ -54,7 +54,7 @@ export function ServicesSection() {
           {services.map((service, index) => (
             <Card
               key={index}
-              className="border-2 hover:border-blue-600 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 group cursor-pointer"
+              className="border border-gray-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 group cursor-pointer"
             >
               <CardContent className="p-6 md:p-8">
                 <div className="mb-4">

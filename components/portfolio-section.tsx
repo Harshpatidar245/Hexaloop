@@ -48,7 +48,7 @@ export function PortfolioSection() {
               className={`px-6 md:px-8 py-2 md:py-3 rounded-full font-medium transition-all ${
                 activeFilter === filter
                   ? 'bg-blue-600 text-white hover:bg-blue-700'
-                  : 'border-2 border-blue-600 text-blue-600 hover:bg-blue-50'
+                  : 'border-2 border-gray-200 text-gray-700 hover:bg-gray-50 hover:shadow-sm'
               }`}
             >
               {filter}
@@ -60,7 +60,7 @@ export function PortfolioSection() {
           {filteredProjects.map((project) => (
             <Card
               key={project.id}
-              className="group overflow-hidden border-2 hover:border-blue-600 transition-all duration-300 hover:shadow-xl cursor-pointer"
+              className="group overflow-hidden border border-gray-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer"
             >
               <div className="relative overflow-hidden aspect-[4/3]">
                 <img
